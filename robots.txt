@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onenonlylabs.github.io/greensafe-icheon/sitemap.xml
